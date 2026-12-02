@@ -1,5 +1,9 @@
 # 🚀 Dayflow HRMS
 
+## Live Deployment
+
+- **Deployed App:** [https://oodo-hrms.vercel.app](https://oodo-hrms.vercel.app)
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Framework-Flask%203.0.2-green.svg)](https://flask.palletsprojects.com/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-blueviolet.svg)](https://www.docker.com/)
